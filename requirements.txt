@@ -1,0 +1,8 @@
+# Core HTTP library for making requests
+requests>=2.31.0
+
+# For better terminal output (colors, formatting)
+colorama>=0.4.6
+
+ipython>=8.0.0  # Better Python shell for debugging
+requests-toolbelt>=1.0.0  # Extra utilities for requests
